@@ -14,3 +14,10 @@ _book
 *.epub
 *.mobi
 *.pdf
+
+/results/
+/config.local.json
+*.xlsx
+*.xlsm
+__pycache__/
+.ipynb_checkpoints/
